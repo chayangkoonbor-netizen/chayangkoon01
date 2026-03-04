@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Final Portfolio ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --pink: #ff85a1; --soft: #fff5f7; --card-bg: #ffffff; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Kanit', sans-serif; background-color: var(--soft); color: #444; }
+        header { padding: 60px 20px; text-align: center; background: #fff; border-bottom: 3px solid var(--pink); }
+        header h1 { font-family: 'Itim', cursive; font-size: 3.5rem; color: var(--pink); margin-bottom: 10px; }
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px 80px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        
+        .card { 
+            background: var(--card-bg); 
+            border-radius: 25px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 20px rgba(255, 133, 161, 0.1); 
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #ffe1e8;
+        }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(255,133,161,0.25); }
+        
+        /* กล่องรูปภาพแบบ Fix ปัญหารูปไม่ขึ้น */
+        .img-box { 
+            width: 100%; 
+            height: 240px; 
+            background: #ffeef2; /* สีสำรอง */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+        .content { padding: 30px; text-align: center; flex-grow: 1; }
+        .tag { display: inline-block; padding: 4px 15px; background: var(--soft); border-radius: 50px; font-size: 0.8rem; color: var(--pink); font-weight: 600; margin-bottom: 15px; }
+        h3 { font-size: 1.3rem; margin-bottom: 25px; min-height: 3rem; display: flex; align-items: center; justify-content: center; color: #555; }
+        
+        .btn { 
+            display: inline-block; 
+            padding: 12px 35px; 
+            background: var(--pink); 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            transition: 0.3s;
+            font-weight: 500;
+            box-shadow: 0 4px 10px rgba(255, 133, 161, 0.3);
+        }
+        .btn:hover { background: #ff4d6d; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MY PORTFOLIO</h1>
+    <p>รวบรวมชิ้นงานออกแบบที่เสร็จสมบูรณ์แล้ว 🎨✨</p>
+</header>
+
+<div class="container">
+    <div class="grid">
+        <article class="card">
+            <div class="img-box"><img src="https://picsum.photos/seed/design1/600/400" alt="Work 1"></div>
+            <div class="content">
+                <span class="tag">Knowledge</span>
+                <h3>งานที่ 1: คอมพิวเตอร์เพื่อการออกแบบ</h3>
+                <a href="https://docs.google.com/document/d/1UZqFiXXtkWx3wpFMn9UCMAX7BIxuebfknzu1j7NzedQ/edit?pli=1&tab=t.0" target="_blank" class="btn">เปิดดูงาน</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-box"><img src="https://picsum.photos/seed/profile2/600/400" alt="Work 2"></div>
+            <div class="content">
+                <span class="tag">Identity</span>
+                <h3>งานที่ 2: ใบปลิวแนะนำตัวเอง</h3>
+                <a href="https://www.canva.com/design/DAG6amVuoK4/Lij0AxN2N-9EZAV_FftcPQ/edit" target="_blank" class="btn">เปิดดูงาน</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-box"><img src="https://picsum.photos/seed/marketing3/600/400" alt="Work 3"></div>
+            <div class="content">
+                <span class="tag">Promotion</span>
+                <h3>งานที่ 3: ใบปลิวประชาสัมพันธ์</h3>
+                <a href="https://www.canva.com/design/DAG7p9HhEH8/cDcv6I-MntpaB95JWYyA-w/edit" target="_blank" class="btn">เปิดดูงาน</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-box"><img src="https://picsum.photos/seed/xmas4/600/400" alt="Work 4"></div>
+            <div class="content">
+                <span class="tag">Seasonal</span>
+                <h3>งานที่ 4: Christmas Card</h3>
+                <a href="https://www.canva.com/design/DAG-Rnk0kNw/GtGXPBP-fXN_08uIqeddvQ/edit" target="_blank" class="btn">เปิดดูงาน</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-box"><img src="https://picsum.photos/seed/newyear5/600/400" alt="Work 5"></div>
+            <div class="content">
+                <span class="tag">Greeting</span>
+                <h3>งานที่ 5: Happy New Year Card</h3>
+                <a href="https://docs.google.com/document/d/1uTfSt_D8ybpZO2c0YgYVE6-Im_xgD_XAwvQ_5DYZJxg/edit?tab=t.0" target="_blank" class="btn">เปิดดูงาน</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-box"><img src="https://picsum.photos/seed/magazine6/600/400" alt="Work 6"></div>
+            <div class="content">
+                <span class="tag">Editorial</span>
+                <h3>งานที่ 6: นิตยสาร / Magazine</h3>
+                <a href="https://www.canva.com/design/DAHC8cEiwU0/zUHdmr1nJXeoKsF29L9U5Q/edit?ui=e30" target="_blank" class="btn">เปิดดูงาน</a>
+            </div>
+        </article>
+    </div>
+</div>
+
+<footer style="text-align: center; padding: 40px; color: #ff85a1;">
+    <p>© 2026 Portfolio Complete! ✨ | รูปขึ้นครบแน่นอนครับ</p>
+</footer>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
